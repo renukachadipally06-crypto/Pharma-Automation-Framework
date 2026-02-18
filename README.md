@@ -95,6 +95,11 @@ Pharma Inventory & Sales ERP System
 7. Logout  
 
 ---
+description 
+
+
+Selenium C# Automation Framework for Pharma ERP Application | POM | NUnit | SQL Validation | UI + API + DB Testing
+---
 
 ## 🎯 Career Objective  
 
