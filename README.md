@@ -1,6 +1,6 @@
 # Pharma-Automation-Framework
 
-# 👩‍💻 Renuka Chadipelly  
+# 👩‍💻 Renuka Chadipally  
 ### Automation Test Engineer | Selenium C# | Pharma ERP Domain  
 
 📍 Hyderabad, India  
